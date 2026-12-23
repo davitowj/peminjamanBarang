@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true
+  },
+  "include": [
+    "server.ts",
+    "db.ts",
+    "types/**/*.ts",
+    "middleware/**/*.ts",
+    "controllers/**/*.ts",
+    "routes/**/*.ts"
+  ]
+}

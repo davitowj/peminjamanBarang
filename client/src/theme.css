@@ -1,0 +1,220 @@
+:root {
+  --sge-teal: #1f636b;
+  --sge-teal-dark: #164b52;
+  --sge-cream: #fff9ee;
+  --sge-peach: #ffebd0;
+  --sge-border: #eddcc4;
+}
+
+body {
+  background-color: var(--sge-cream);
+  color: #1d3f44;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+.sge-navbar-wrap {
+  padding-top: 1.25rem;
+}
+
+.sge-navbar {
+  background-color: #ffffff;
+  border: 1px solid var(--sge-border);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(31, 99, 107, 0.08);
+  padding: 0.65rem 1.25rem;
+}
+
+.sge-brand {
+  color: var(--sge-teal);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.sge-nav-link {
+  color: var(--sge-teal);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.85rem;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  transition: background-color 0.15s ease;
+}
+
+.sge-nav-link:hover,
+.sge-nav-link.active {
+  background-color: var(--sge-peach);
+  color: var(--sge-teal-dark);
+}
+
+.sge-hero-title {
+  color: var(--sge-teal);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.sge-peach-card {
+  background-color: var(--sge-peach);
+  border: 1px solid var(--sge-border);
+  border-radius: 14px;
+}
+
+.sge-card {
+  background-color: #ffffff;
+  border: 1px solid var(--sge-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(31, 99, 107, 0.05);
+  overflow: hidden;
+}
+
+.btn-teal {
+  background-color: var(--sge-teal);
+  border-color: var(--sge-teal);
+  color: #ffffff;
+}
+
+.btn-teal:hover,
+.btn-teal:focus {
+  background-color: var(--sge-teal-dark);
+  border-color: var(--sge-teal-dark);
+  color: #ffffff;
+}
+
+.btn-outline-teal {
+  color: var(--sge-teal);
+  border-color: var(--sge-teal);
+  background-color: transparent;
+}
+
+.btn-outline-teal:hover {
+  background-color: var(--sge-teal);
+  border-color: var(--sge-teal);
+  color: #ffffff;
+}
+
+.text-teal {
+  color: var(--sge-teal) !important;
+}
+
+.badge-teal-soft {
+  background-color: #e2f1f2;
+  color: var(--sge-teal-dark);
+}
+
+/* Desain tabel modern */
+.sge-table thead th {
+  background-color: #fdf4e7;
+  color: var(--sge-teal);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid var(--sge-border);
+  padding: 0.9rem 1rem;
+}
+
+.sge-table tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid #f5eadb;
+  vertical-align: middle;
+}
+
+.sge-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.sge-table tbody tr:hover {
+  background-color: #fffaf2;
+}
+
+.sge-item-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--sge-peach);
+  color: var(--sge-teal);
+  font-weight: 800;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sge-stock-bar {
+  height: 6px;
+  width: 110px;
+  background-color: #efe5d6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.sge-stock-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.sge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.sge-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.sge-pill-good {
+  background-color: #e6f4ea;
+  color: #1e6b3a;
+}
+
+.sge-pill-good .sge-pill-dot {
+  background-color: #2e8b57;
+}
+
+.sge-pill-warn {
+  background-color: #fff4db;
+  color: #8a5a00;
+}
+
+.sge-pill-warn .sge-pill-dot {
+  background-color: #d99000;
+}
+
+.sge-pill-bad {
+  background-color: #fde8e8;
+  color: #9b1c1c;
+}
+
+.sge-pill-bad .sge-pill-dot {
+  background-color: #dc2626;
+}
+
+.sge-filter-chip {
+  border: 1px solid var(--sge-border);
+  background-color: #fffdf9;
+  color: #4f6b6e;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  transition: all 0.15s ease;
+}
+
+.sge-filter-chip.active,
+.sge-filter-chip:hover {
+  background-color: var(--sge-teal);
+  border-color: var(--sge-teal);
+  color: #ffffff;
+}
